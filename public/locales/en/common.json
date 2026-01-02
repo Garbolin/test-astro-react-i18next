@@ -1,0 +1,12 @@
+{
+  "title": "Hello from Astro",
+  "button": "Counter: {{count}}",
+  "switch_language": "Switch to Spanish",
+
+  "tabs_account": "Account",
+  "tabs_password": "Password",
+  "tabs_settings": "Settings",
+  "tabs_account_content": "Account tab content.",
+  "tabs_password_content": "Password tab content.",
+  "tabs_settings_content": "Settings tab content."
+}

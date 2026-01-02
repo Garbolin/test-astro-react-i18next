@@ -1,0 +1,12 @@
+{
+  "title": "Hola desde Astro",
+  "button": "Contador: {{count}}",
+  "switch_language": "Cambiar a inglés",
+
+  "tabs_account": "Cuenta",
+  "tabs_password": "Contraseña",
+  "tabs_settings": "Ajustes",
+  "tabs_account_content": "Contenido de la pestaña de cuenta.",
+  "tabs_password_content": "Contenido de la pestaña de contraseña.",
+  "tabs_settings_content": "Contenido de la pestaña de ajustes."
+}

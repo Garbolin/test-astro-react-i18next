@@ -1,14 +1,26 @@
+---
+import { LanguageIsland } from "../components/LanguageIsland";
+import { LanguageProvider } from "../providers/languageProvider";
+import HeadUpdater from "../components/HeadUpdater";
+import i18n from "i18next"
+---
+
+
 <!doctype html>
-<html lang="en">
+<html lang={i18n.language}>
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<meta name="generator" content={Astro.generator} />
-		<title>Astro Basics</title>
+		<title>{i18n.t("title")}</title>
 	</head>
 	<body>
-		<slot />
+		<LanguageProvider client:load initialLanguage={i18n.language}>
+			<HeadUpdater client:load />
+			<LanguageIsland client:load />
+			<slot />
+		</LanguageProvider>
 	</body>
 </html>
 
