@@ -16,11 +16,7 @@ import i18n from "i18next"
 		<title>{i18n.t("title")}</title>
 	</head>
 	<body>
-		<LanguageProvider client:load initialLanguage={i18n.language}>
-			<HeadUpdater client:load />
-			<LanguageIsland client:load />
-			<slot />
-		</LanguageProvider>
+		<slot />
 	</body>
 </html>
 

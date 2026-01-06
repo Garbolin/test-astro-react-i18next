@@ -2,6 +2,9 @@
 import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
 import { TabsIsland } from '../components/TabsIsland.tsx';
+import { LanguageProvider } from "../providers/languageProvider";
+import HeadUpdater from "../components/HeadUpdater";
+import { LanguageIsland } from "../components/LanguageIsland";
 
 import i18n from "i18next";
 // Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
@@ -11,4 +14,8 @@ import i18n from "i18next";
 <Layout lang={i18n.language}>
 	<Welcome />
 	<TabsIsland client:load initialLanguage={i18n.language}/>
+	<LanguageProvider client:load initialLanguage={i18n.language}>
+			<HeadUpdater client:load />
+			<LanguageIsland client:load />
+	</LanguageProvider>
 </Layout>
